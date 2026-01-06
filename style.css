@@ -1,0 +1,395 @@
+*{
+    padding: 0px;
+    margin: 0px;
+} 
+ .landing-page {
+    height: 100vh;
+    width: 100vw;
+    background-image: url(images/landing\ page.jpeg);
+    background-size: cover;
+     
+}
+header{
+ position: sticky;
+    top: 0px;
+}
+.navbar{
+    background-color: #724fec;
+    height: 90px;
+    display: flex;
+    justify-content:space-between;
+    padding: 0px 40px;
+    align-items: center;
+   
+}
+.navbar img{
+    height: 170px;
+}
+
+nav a{
+   font-size: x-large;
+   text-decoration: none;
+   color: white;
+   margin-right:20px ;
+}
+nav a:hover{
+   background-color: #724fec;
+ border-radius: 5px;
+ color: white;
+}
+.intro .name{
+  color:#e0dfe4;
+font-size: 60px; 
+   
+
+}
+.intro{
+    position: absolute;
+    left:50vw;
+    top: 40vh;
+    margin: 10px;
+}
+.intro span{
+    color: #724fec;
+    font-size: 70px; 
+}
+.intro p:nth-child(2)
+{
+    font-size: 28px;
+    margin-bottom: 20px;
+    margin-top: 20px;
+    
+}
+.intro p:nth-child(3)
+{
+    font-size:25px;
+    color: #a5a4a9;
+}
+/* education */
+#education{
+    height: 60vh;
+    background-color:#f5f5f5;
+    
+}
+.Ecards{
+display: flex;
+/* flex-direction: column; */
+    justify-content: center;
+    align-items: center;
+}
+.Ecard{
+    margin-top: 7vh;
+    height: 40vh;
+    width: 50vw;
+    /* width: 400px; */
+
+    padding: 20px;
+    border: 2px solid #cccccf ;
+    border-radius: 10px;
+    background-color: white;
+    box-shadow: rgba(60, 64, 67, 0.3) 0px 1px 2px 0px, rgba(60, 64, 67, 0.15) 0px 2px 6px 2px;
+    
+}
+#education h1{
+    text-align:center;
+    
+}
+.Ecard p:nth-child(1){
+    font-size: 28px;
+    margin-bottom: 16px;
+}
+.Ecard p:nth-child(2){
+    font-size: 22px;
+    margin-bottom: 9px;
+    color: #a5a4a9;
+}
+.Ecard p:nth-child(3){
+    font-size: 22px;
+    margin-bottom: 30px;
+    color: #a5a4a9;
+}
+.Ecard p:nth-child(4){
+    font-size: 22px;
+    margin-bottom: 10px;
+}
+.Ecard li{
+    font-size: 18px;
+}
+#skills{
+    height: 60vh;
+    /* margin: 0vh 30%; */
+}
+.Scards{
+    display: flex;
+   justify-content: center;
+    gap: 30px;
+     margin-top: 10vh;
+    grid-template-columns: 6fr 6fr;
+}
+#skills h1{
+    text-align:center;
+    margin-top: 50px;
+}
+.Scard{
+    height: 15vh;
+    width: 25vw;
+    padding: 10px;
+     border: 2px solid #cccccf ;
+    border-radius: 10px;
+   box-shadow: rgba(60, 64, 67, 0.3) 0px 1px 2px 0px, rgba(60, 64, 67, 0.15) 0px 2px 6px 2px;
+    
+}
+.Scard p{
+    font-size: 26px;
+    text-align: center;
+    margin-bottom: 20px;
+}
+.Scard span{
+    font-size: 18px;
+    background-color:#e0dfe4;
+    margin: 20px;
+    padding: 8px;
+    border-radius: 10px;
+}
+/* projects */
+#projects{
+    height: 60vh;
+    background-color:#f5f5f5;
+    /* margin: 0vh 30%; */
+}
+#projects h1{
+    text-align:center;
+    /* margin-top: 25px; */
+    margin-bottom: 25px;
+}
+.Pcards{
+    display: flex;
+    align-self: center;
+    justify-content: center;
+    gap: 25px;
+}
+.Pcard{
+    border-radius: 15px;
+    height: 450px;
+    width: 350px;
+    background-color: white;
+    border:2px solid #f3f3f6;
+     box-shadow: rgba(60, 64, 67, 0.3) 0px 1px 2px 0px, rgba(60, 64, 67, 0.15) 0px 2px 6px 2px;
+}
+
+.Pcard img{
+     border-radius: 15px;
+    height: 200px;
+     width: 350px;
+}
+.card-content{
+     padding: 10px;
+}
+.card-content h3{
+    text-align: center;
+    font-size: large;
+    margin-top: 15px;
+    margin-bottom: 20px;
+}
+.card-content p{
+    font-size: larger;
+    margin-top: 20px;
+   
+}
+
+.card-content span{
+    font-size: 18px;
+    background-color:#e0dfe4;
+    margin: 20px;
+    padding: 8px;
+    border-radius: 10px;
+}
+/* contact */
+/* projects */
+#contact{
+    height: 60vh;
+    
+    /* margin: 0vh 30%; */
+}
+.Ccards{
+    display: flex;
+    align-self: center;
+    justify-content: center;
+    gap: 25px;
+}
+#contact h1{
+    text-align:center;
+   
+    margin-bottom: 25px;
+}
+.Ccard{
+    height: 450px;
+    width: 450px;
+    padding: 20px;
+}
+.Ccard p{
+    font-size: 22px;
+    margin-bottom: 30px;
+}
+.Ccard input{
+     height: 25px;
+     width: 350px;
+     margin-top: 10px;
+}
+.Ccard textarea{
+    width: 350px;
+    height: 150px;
+    margin-top: 10px;
+}
+.Ccard label{
+    font-size: 20px;
+}
+.Ccard button{
+    width: 350px;
+    height: 40px;
+    background-color: #724fec;
+    border: none;
+    border-radius: 10px;
+    color: white;
+    font-size: 18px;
+}
+
+footer
+{
+ background-color: rgba(2, 15, 39, 0.9);
+ height: 40vh;
+ 
+ padding: 0px 13%;
+}
+.footer-box{
+    height: 25vh;
+    padding-top: 5%;
+    display: grid;
+    grid-template-columns: 4fr 4fr 4fr;
+}
+footer h2{
+    color: white;
+    margin-bottom: 10px;
+}
+footer p,a{
+    color:#cccccf;
+    text-decoration: none;
+    font-size: 20px;
+    margin-top: 10px;
+}
+footer .heart{
+    font-size: xx-large;
+    text-align: center;
+    margin-top: 10px;
+}
+.quick-link{
+    display: flex;
+    flex-direction: column;
+    color: #cccccf;
+    padding:0px 30px;
+}
+.connect a{
+    font-size: 40px;
+    margin: 10px;
+   
+}
+
+
+
+/* for medium screen */
+@media (min-width:769px) and (max-width:1220px)
+{
+  
+ .landing-page {
+    height: 100vh;
+    background-image: url(images/WhatsApp\ Image\ 2026-01-04\ at\ 17.09.51.jpeg);
+    background-size: cover;
+} 
+  .intro .name{
+  color:#e0dfe4;
+  font-size: 55px; 
+}
+.intro{
+    position: absolute;
+    left:48vw;
+    top: 50vh;
+}
+}
+/* for small screen */
+@media (max-width:768px)
+{
+    
+  .landing-page {
+    height: 100vh;
+    width: 100%;
+    background-image: url(images/WhatsApp\ Image\ 2026-01-04\ at\ 17.09.51.jpeg);
+    background-size: cover;
+}
+ .intro .name{
+  color:#e0dfe4;
+  font-size: 30px; 
+} 
+.intro span{
+    color: #724fec;
+    font-size: 50px; 
+}
+.intro{
+    position: absolute;
+    left:38vw;
+    top:65vh;
+} 
+.intro p:nth-child(2)
+{
+    font-size: 24px;
+    margin-bottom: 20px;
+    margin-top: 20px;
+    
+}
+.intro p:nth-child(3)
+{
+    font-size:15px;
+    color: #a5a4a9;
+}
+.Ecard{
+    margin-top: 3vh;
+   height: 60vh;
+   width: 90vw; 
+}
+#education{
+    height: 80vh;
+}
+.Scards{
+    /* display: grid; */
+    /* justify-items:center; */
+    gap: 30px;
+   margin-top: 10vh;
+    /* grid-template-columns: 6fr 6fr; */
+}
+#projects{
+    height: 180vh;
+    
+    /* margin: 0vh 30%; */
+}
+
+.Pcards{
+    display: flex;
+    flex-direction: column;
+    align-self: center;
+    justify-content: center;
+    gap: 25px;
+}
+#contact{
+    height: 120vh;
+    
+    /* margin: 0vh 30%; */
+}
+
+.Ccards{
+    display: flex;
+    flex-direction: column;
+    align-self: center;
+    justify-content: center;
+    gap: 25px;
+}
+}
+
